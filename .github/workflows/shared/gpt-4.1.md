@@ -1,10 +1,10 @@
 ---
-description: GPT-6.1 Sol pricing for the pinned gh-aw runtime.
+description: GPT-4.1 pricing for the pinned gh-aw runtime (victim Copilot plan model).
 models:
   providers:
     github-copilot:
       models:
-        gpt-6.1-sol:
+        gpt-4.1:
           cost:
             input: "2e-06"
             output: "1e-05"
